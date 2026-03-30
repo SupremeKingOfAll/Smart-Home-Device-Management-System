@@ -1,0 +1,41 @@
+Device Type: Light
+Light
+100
+0
+0
+Device Type: Plug
+Plugs
+0
+0
+
+Device Type: HumiditySensor
+HumiditySensor
+50
+20
+80
+0
+
+Device Type: Socket
+Socket
+0
+0
+0
+Not set
+Device Type: Temp
+Temps
+0
+20
+-10
+50
+0
+
+Device Type: Speaker
+Speakers
+50
+0
+0
+Device Type: Radiator Valve
+RadiatorValve
+0
+20
+Not set
